@@ -1,4 +1,4 @@
-![](https://4.bp.blogspot.com/-pwZ7k5WJktI/VY1twV74O6I/AAAAAAAAYY0/IMHRDokecXI/s1600/personajes-disney-10761.jpg)
+![](http://4everstatic.com/imagenes/850xX/animados/personajes-de-disney,-collage-148144.jpg)
 
 **FRASES CELEBRES**
 
