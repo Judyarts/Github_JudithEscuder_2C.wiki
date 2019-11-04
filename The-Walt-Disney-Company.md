@@ -13,5 +13,5 @@ Posteriormente en el mundo del cine se estrenarían películas como “La isla d
 ![](https://laverdaderahistoriade.com/wp-content/uploads/2018/03/La-verdadera-historia-de-Walt-Disney-680x350.jpg)
 Walt Disney murió el 15 de diciembre de 1966 a los 65 años a causa de un cáncer de pulmón.
 
-[Atrás](FRASES CELEBRES Y MEJORES PELÍCULAS DISNEY SEGÚN LA AUDIENCIA)
+[Atrás](https://github.com/Judyarts/Github_JudithEscuder_2C/wiki/FRASES-CELEBRES-Y-MEJORES-PEL%C3%8DCULAS-DISNEY-SEG%C3%9AN--LA-AUDIENCIA)
 [Siguiente](VILLANXS)
