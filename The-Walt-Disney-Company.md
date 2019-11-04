@@ -24,7 +24,7 @@ Walt Disney murió el 15 de diciembre de 1966 a los 65 años a causa de un cánc
 | “El amor es una filosofía de vida, no una etapa de enamoramiento”.  | 
 | “No duermas para descansar, duerme para soñar. Porque los sueños están para cumplirse”.  |  
 
-| Películas | Cronología |
+| Mejores películas según la audiencia | Cronología |
 | ------------- | ------------- |
 | El Jorobado de Notre Dame | 1996 |
 | Tarzán  | 1999 |
