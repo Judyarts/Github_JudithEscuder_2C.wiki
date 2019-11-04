@@ -13,3 +13,5 @@
 | Claude Frollo  | Eh, aquí hay uno que no será nombrado padre del año: Claude Frollo no solo tiene su propia cruzada contra los gitanos, sino que también mata a la madre del pobre Quasimodo. No teniendo bastante con eso, encierra al pobre muchacho en la Catedral de Notre Dame. ¿Hay algo más maligno y descorazonador que eso?  | 
 | Shan Yu | Asesino en serie, líder de los Hunos... ¿Qué más necesitáis? Shan Yu es malo; no solo quiere invadir un país del tamaño de China si no que también quiere cargarse al Emperador y al Ejército imperial. ¿Cómo es de maligno? Cuando se encuentra con los mensajeros del Emperador decide dejarlos en libertad para que lleven su mensaje pero antes le pregunta, con sarcasmo, a uno de sus compinches: "¿Cúantos hombres se necesitan para entregar un mensaje?" Ah, y esos ojos. Malo... malo. |
 | Capitán Garfio  | MALO POR EXCELENCIA. Vamos a ver, viaja por los mares buscando a un niño y de paso al cocodrilo que le dejó sin mano. No dejará Nunca Jamás hasta que lo consiga, una Tierra en la que, por cierto, viven más niños que casualmente nunca crecen. ¿En serio las ansias de venganza pueden conseguir tanto?  |
+
+[Atrás](Ratchet)
