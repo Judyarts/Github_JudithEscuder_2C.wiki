@@ -1,4 +1,4 @@
-![](http://4everstatic.com/imagenes/850xX/animados/personajes-de-disney,-collage-148144.jpg)
+![](https://cadenaser00.epimg.net/programa/imagenes/2017/07/14/la_script/1500056474_269027_1500062267_noticia_normal.jpg)
 
 **FRASES CELEBRES**
 
