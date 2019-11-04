@@ -1,3 +1,4 @@
+https://www.losreplicantes.com/images/articulos/10000/10796/t5.jpg
 | VILLANX | Saber mas... |
 | ------------- | ------------- |
 | Scar | La familia... ¿qué tipo de tío te juega esa mala pasada? No solo mata a Mufasa, su propio hermano, sino que además hace que Simba, su sobrino, viva con un sentimiento de culpa al pensar que su padre ha muerto por su culpa. Eso sí, tiene un punto carismático; preguntar a las hienas. |
