@@ -11,6 +11,8 @@
 | “El amor es una filosofía de vida, no una etapa de enamoramiento”.  | 
 | “No duermas para descansar, duerme para soñar. Porque los sueños están para cumplirse”.  |  
 
+![](https://p7.hiclipart.com/preview/406/1000/966/elsa-anna-disney-princess-deviantart-disney-princess.jpg)
+
 | Mejores películas según la audiencia | Cronología |
 | ------------- | ------------- |
 | El Jorobado de Notre Dame | 1996 |
