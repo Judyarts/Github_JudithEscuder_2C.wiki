@@ -1,3 +1,5 @@
+![](https://4.bp.blogspot.com/-pwZ7k5WJktI/VY1twV74O6I/AAAAAAAAYY0/IMHRDokecXI/s1600/personajes-disney-10761.jpg)
+
 **FRASES CELEBRES**
 
 | Frase | 
@@ -25,3 +27,5 @@
 | ¡Rompe Ralph!  | 2012 |
 | Frozen  | 2013 |
 | Pinocho  | 1940 |
+
+![](https://4.bp.blogspot.com/-pwZ7k5WJktI/VY1twV74O6I/AAAAAAAAYY0/IMHRDokecXI/s1600/personajes-disney-10761.jpg)
