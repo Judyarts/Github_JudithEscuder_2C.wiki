@@ -1,4 +1,4 @@
-![](https://cadenaser00.epimg.net/programa/imagenes/2017/07/14/la_script/1500056474_269027_1500062267_noticia_normal.jpg)
+![](https://es.topcoolweb.com/wp-content/uploads/2018/09/DISNEY_PERSONAJES.png)
 
 **FRASES CELEBRES**
 
