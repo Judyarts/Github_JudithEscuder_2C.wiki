@@ -7,3 +7,20 @@ The Walt Disney Company, también conocida simplemente como Disney, es la compa�
 Walt Disney nació el 5 de diciembre de 1901,  fue un productor, director, guionista y animador estadounidense, con posibles orígenes españoles. Nacido en Chicago, pasó los años más felices de su infancia en una granja cerca de Marceline (Missouri), hasta que en 1909 su padre enfermó y la familia se trasladó a Kansas City.
 
 ![](https://www.bolsamania.com/cine/wp-content/uploads/2015/01/491.jpg)
+
+Durante los años 50 y 60 Walt Disney Productions pasó a ser una de las mayores productoras cinematográficas, al tiempo que Disney intentaba mantener el mayor control artístico posible. La compañía abordó la publicación de literatura infantil y cómics, la mayoría de ellos protagonizados por sus personajes el pato Donald y el perro Pluto.
+Posteriormente en el mundo del cine se estrenarían películas como “La isla del tesoro”, “Robin Hood” o “Mary Poppins”, todas ellas con actores reales. En animación, llegarían obras inolvidables como “Peter Pan”, “Aladdin”, “El rey león” o “Pocahontas”. Todas estas creaciones le han llevado a representar la persona que más número de premios Oscar ha recibido (un total de 32).
+![](https://laverdaderahistoriade.com/wp-content/uploads/2018/03/La-verdadera-historia-de-Walt-Disney-680x350.jpg)
+Walt Disney murió el 15 de diciembre de 1966 a los 65 años a causa de un cáncer de pulmón.
+
+FRASES CELEBRES 
+
+| Frase | Insomniac Games |
+| ------------- | ------------- |
+| “Piensa, Sueña, Cree y Atrévete”. | Sony Computer Entertainment |
+| “Las ideas proceden de la curiosidad”.  | Play Station  |
+| “Hacer lo imposible es una forma de diversión”.  | Platformas y Disparos en tercera persona |
+| “Aprendí  que lo difícil no es llegar a la cima, sino jamás dejar de subir”.  | www.ratchetandclank.com  | 
+| “El amor es una filosofía de vida, no una etapa de enamoramiento”.  | 
+| “No duermas para descansar, duerme para soñar. Porque los sueños están para cumplirse”.  |  
+
