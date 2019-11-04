@@ -1,4 +1,5 @@
-![](https://www.losreplicantes.com/images/articulos/10000/10796/t5.jpg)
+[![Logotipo](https://www.losreplicantes.com/images/articulos/10000/10796/t5.jpg)](https://www.lavanguardia.com/cribeo/cultura/20131116/47293786315/los-10-mejores-villanos-de-disney.html)
+
 
 | VILLANX | Saber mas... |
 | ------------- | ------------- |
