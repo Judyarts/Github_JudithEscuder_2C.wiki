@@ -11,7 +11,7 @@
 | “El amor es una filosofía de vida, no una etapa de enamoramiento”.  | 
 | “No duermas para descansar, duerme para soñar. Porque los sueños están para cumplirse”.  |  
 
-![](https://p7.hiclipart.com/preview/406/1000/966/elsa-anna-disney-princess-deviantart-disney-princess.jpg)
+![](https://st-listas.20minutos.es/images/2015-10/403077/list_640px.jpg?1518182487)
 
 | Mejores películas según la audiencia | Cronología |
 | ------------- | ------------- |
