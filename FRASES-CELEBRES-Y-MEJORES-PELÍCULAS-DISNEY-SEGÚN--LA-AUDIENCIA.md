@@ -29,3 +29,5 @@
 | Pinocho  | 1940 |
 
 ![](https://4.bp.blogspot.com/-pwZ7k5WJktI/VY1twV74O6I/AAAAAAAAYY0/IMHRDokecXI/s1600/personajes-disney-10761.jpg)
+
+https://github.com/Judyarts/Github_JudithEscuder_2C/wiki/The-Walt-Disney-Company
