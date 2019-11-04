@@ -14,4 +14,5 @@ Posteriormente en el mundo del cine se estrenarían películas como “La isla d
 Walt Disney murió el 15 de diciembre de 1966 a los 65 años a causa de un cáncer de pulmón.
 
 [Atrás](https://github.com/Judyarts/Github_JudithEscuder_2C/wiki/FRASES-CELEBRES-Y-MEJORES-PEL%C3%8DCULAS-DISNEY-SEG%C3%9AN--LA-AUDIENCIA)
+
 [Siguiente](VILLANXS)
