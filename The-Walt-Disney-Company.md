@@ -3,3 +3,7 @@ Welcome to the Github_JudithEscuder_2C wiki!
 ![](https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/870/544/75/dam/disney-world/home/destination/happily-ever-after-blue-230x100.jpg?1569876462810)
 
 The Walt Disney Company, también conocida simplemente como Disney, es la compañía de medios de comunicación y entretenimiento más grande del mundo. Fundada el 16 de octubre de 1923 por Walt Disney, el estudio empezaría a competir en 1928 contra Fleischer Studios con Steamboat Willie y con los cortometrajes Silly Symphonies; y en 1930 empezaría la producción de Blancanieves y los siete enanitos, que sería estrenada en 1937, la cual tuvo éxito al poco tiempo de fundarse la compañía, con un valor de producción de 1 250 000 dólares. Este largometraje haría que la compañía empezara a tener reconocimiento, hasta el día de hoy. 
+
+Walt Disney nació el 5 de diciembre de 1901,  fue un productor, director, guionista y animador estadounidense, con posibles orígenes españoles. Nacido en Chicago, pasó los años más felices de su infancia en una granja cerca de Marceline (Missouri), hasta que en 1909 su padre enfermó y la familia se trasladó a Kansas City.
+
+![](https://www.bolsamania.com/cine/wp-content/uploads/2015/01/491.jpg)
