@@ -1,4 +1,4 @@
-Welcome to the Github_JudithEscuder_2C wiki!
+
 
 ![](https://cdn1.parksmedia.wdprapps.disney.com/resize/mwImage/1/870/544/75/dam/disney-world/home/destination/happily-ever-after-blue-230x100.jpg?1569876462810)
 
