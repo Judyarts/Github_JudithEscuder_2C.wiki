@@ -15,12 +15,12 @@ Walt Disney murió el 15 de diciembre de 1966 a los 65 años a causa de un cánc
 
 FRASES CELEBRES 
 
-| Frase | Insomniac Games |
-| ------------- | ------------- |
-| “Piensa, Sueña, Cree y Atrévete”. | Sony Computer Entertainment |
-| “Las ideas proceden de la curiosidad”.  | Play Station  |
-| “Hacer lo imposible es una forma de diversión”.  | Platformas y Disparos en tercera persona |
-| “Aprendí  que lo difícil no es llegar a la cima, sino jamás dejar de subir”.  | www.ratchetandclank.com  | 
+| Frase | 
+| ------------- | 
+| “Piensa, Sueña, Cree y Atrévete”. | 
+| “Las ideas proceden de la curiosidad”.  |
+| “Hacer lo imposible es una forma de diversión”.  |
+| “Aprendí  que lo difícil no es llegar a la cima, sino jamás dejar de subir”.  |
 | “El amor es una filosofía de vida, no una etapa de enamoramiento”.  | 
 | “No duermas para descansar, duerme para soñar. Porque los sueños están para cumplirse”.  |  
 
